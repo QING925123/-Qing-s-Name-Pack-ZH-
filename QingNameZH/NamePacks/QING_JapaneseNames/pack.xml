@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NamePack>
+  <displayName>东方风格：扶桑</displayName>
+  <author>青茗</author>
+  <description>不翻译，直接生成日式中文名：姓氏 800 个、男名 1200 个、女名 1200 个、绰号 186 个。姓氏取自日本姓氏人口排行（siikamiika/japanese-family-names），名字取自日本新生儿取名统计 2008–2022（bond-lab/namae-bc），统一转成简体中文、剔除假名与生僻字。启用后在本包所在行右侧调节生成几率（默认 5%），决定新小人的名字换成日式名的概率；与「东方风格：华夏」互斥，两套风格同时开启会混在一起，建议只开一个。</description>
+  <category>names</category>
+  <type>generator</type>
+  <language>ChineseSimplified</language>
+  <version>1</version>
+</NamePack>

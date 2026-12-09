@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<NamePack>
+    <displayName>中世纪风格：诺曼/日耳曼</displayName>
+    <author>青茗</author>
+    <description>诺曼与日耳曼系的中世纪人名、姓氏与称号。生成时直接产出中文名，不经过字典翻译，因此不会被任何翻译包覆盖，也不影响原版名称翻译。称号只取特征、动物、象征类绰号，不含铁匠、木匠这类职业称谓。选词参考 DMNES（中世纪欧洲人名辞典）等公开史料并做中文音译，非官方译名，可按需增删。</description>
+    <type>generator</type>
+    <category>names</category>
+    <language>ChineseSimplified</language>
+    <version>1</version>
+</NamePack>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  名称包清单（生成包骨架）
+
+  用法：把整个 Generator 目录复制到 <你的Mod>/NamePacks/ 下，改成自己的目录名。
+  生成包不翻译，直接给小人取中文名，所以需要四个词表文件。
+  完整说明见 Docs/名称包开发规范.md 第 5 节。
+-->
+<NamePack>
+  <displayName>示例风格姓名池</displayName>
+  <author>你的名字</author>
+
+  <!-- 写清风格取向与词表规模，玩家靠这句话判断要不要开 -->
+  <description>某个风格的中文姓名池：姓氏若干、男名若干、女名若干、绰号若干。启用后按概率直接生成中文名。</description>
+
+  <language>ChineseSimplified</language>
+  <version>1</version>
+
+  <!-- translator 翻译包 / generator 生成包 -->
+  <type>generator</type>
+
+  <!-- names 姓名页 / places 地名与组织名页 -->
+  <category>names</category>
+</NamePack>

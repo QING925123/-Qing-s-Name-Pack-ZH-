@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  名称包清单（翻译包骨架）
+
+  用法：把整个 Translator 目录复制到 <你的Mod>/NamePacks/ 下，改成自己的目录名。
+  字段全部可选，缺省时按默认值处理。完整说明见 Docs/名称包开发规范.md 第 3 节。
+-->
+<NamePack>
+  <!-- 设置界面里显示的名字 -->
+  <displayName>示例翻译包</displayName>
+
+  <!-- 作者，显示在包名下方 -->
+  <author>你的名字</author>
+
+  <!-- 鼠标悬停提示：写清内容范围与数据来源，玩家靠这句话决定要不要开 -->
+  <description>一句话说明这个包翻译了什么、数据从哪来。例如：原版随机人名音译，共 400 条。</description>
+
+  <language>ChineseSimplified</language>
+  <version>1</version>
+
+  <!-- translator 翻译包 / generator 生成包 -->
+  <type>translator</type>
+
+  <!-- names 姓名页 / places 地名与组织名页 -->
+  <category>names</category>
+</NamePack>

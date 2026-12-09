@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QING_NameZH_ModName>青的角色名称汉化补全</QING_NameZH_ModName>
+  <QING_NameZH_SettingsCategory>青的角色名称汉化补全</QING_NameZH_SettingsCategory>
+  <QING_NameZH_Intro>把英文人名映射成中文。名称包放在任意 Mod 的 NamePacks 目录下即可自动识别。</QING_NameZH_Intro>
+  <QING_NameZH_ScopeShuffled>随机名（随机小人生成、随机改名）</QING_NameZH_ScopeShuffled>
+  <QING_NameZH_ScopeShuffledTip>作用于 NameBank 的随机名池。</QING_NameZH_ScopeShuffledTip>
+  <QING_NameZH_ScopeSolid>固定传记名（世界小人的姓名库）</QING_NameZH_ScopeSolid>
+  <QING_NameZH_ScopeSolidTip>作用于 SolidBioDatabase 与玩家内容的固定姓名。</QING_NameZH_ScopeSolidTip>
+  <QING_NameZH_OnlyChinese>仅在中文界面下生效</QING_NameZH_OnlyChinese>
+  <QING_NameZH_OnlyChineseTip>避免英文玩家看到中文名。关闭后无论界面语言都会替换。</QING_NameZH_OnlyChineseTip>
+  <QING_NameZH_LogMissing>记录未翻译的名字（排错用）</QING_NameZH_LogMissing>
+  <QING_NameZH_LogMissingTip>启动时把名字池里没有译文的英文名写进日志，方便补数据。</QING_NameZH_LogMissingTip>
+  <QING_NameZH_PacksHeader>名称包：共 {0} 个，已启用 {1} 个</QING_NameZH_PacksHeader>
+  <QING_NameZH_TabNames>姓名包</QING_NameZH_TabNames>
+  <QING_NameZH_TabPlaces>地名与组织包</QING_NameZH_TabPlaces>
+  <QING_NameZH_ChanceValue>{0}%</QING_NameZH_ChanceValue>
+  <QING_NameZH_UI_GenShare>生成占比</QING_NameZH_UI_GenShare>
+  <QING_NameZH_UI_GenShareTip>新角色抽中「风格名」的总概率，是所有启用生成包占比之和；抽中后再按各包占比分配。例如华夏 5%、扶桑 10%：15% 的角色会得到风格名，其中华夏约三分之一、扶桑约三分之二。整名同源：姓、名、昵称都取自抽中的同一个包，不会混搭。姓氏仍会被强制沿用，保证同一家族一致。只影响之后新生成的角色。</QING_NameZH_UI_GenShareTip>
+  <QING_NameZH_UI_ShareTotal>合计 {0}%</QING_NameZH_UI_ShareTotal>
+  <QING_NameZH_UI_ShareCapped>合计 {0}% → 必定命中，按占比分配：{1}</QING_NameZH_UI_ShareCapped>
+  <QING_NameZH_KindGenerator>生成器</QING_NameZH_KindGenerator>
+  <QING_NameZH_SelectAll>全选</QING_NameZH_SelectAll>
+  <QING_NameZH_SelectNone>全不选</QING_NameZH_SelectNone>
+  <QING_NameZH_NoPacks>没有发现名称包。把包放进任意 Mod 的 NamePacks 目录后点「重新扫描」。</QING_NameZH_NoPacks>
+  <QING_NameZH_RestartHint>改动只对新生成的角色生效；要彻底重置随机名池请重启游戏。</QING_NameZH_RestartHint>
+  <QING_NameZH_Rescan>重新扫描</QING_NameZH_Rescan>
+  <QING_NameZH_SourceBuiltIn>内置包</QING_NameZH_SourceBuiltIn>
+  <QING_NameZH_SourceMod>其他 Mod</QING_NameZH_SourceMod>
+  <QING_NameZH_SourceExternal>外部文件夹</QING_NameZH_SourceExternal>
+  <QING_NameZH_EntryCount>{0} 条</QING_NameZH_EntryCount>
+  <QING_NameZH_InvalidLines>含 {0} 处编码/格式问题</QING_NameZH_InvalidLines>
+  <QING_NameZH_RescanTip>重新扫描所有 Mod 的 NamePacks 文件夹。新增或修改名称包后点这里。</QING_NameZH_RescanTip>
+  <QING_NameZH_ExportLogTip>把未翻译的名字与名字池覆盖率写进日志文件。</QING_NameZH_ExportLogTip>
+  <QING_NameZH_UI_TabGlobal>全局配置</QING_NameZH_UI_TabGlobal>
+  <QING_NameZH_UI_SectionScope>翻译</QING_NameZH_UI_SectionScope>
+  <QING_NameZH_UI_SectionGenerate>中文名生成</QING_NameZH_UI_SectionGenerate>
+  <QING_NameZH_UI_NickChance>昵称出现率</QING_NameZH_UI_NickChance>
+  <QING_NameZH_UI_NickChanceTip>生成中文名时，有多大比例会再配一个昵称。昵称只取自抽中那个包自己的绰号表，不会从名字派生、也不跨包借用；包没提供绰号表时就不配。原版大多数小人只有名和姓，所以默认 10%：一百个生成的中文名里只有一个带昵称。拖到 0% 就只有名和姓，拖到 100% 则每个都带。只影响之后新生成的角色。</QING_NameZH_UI_NickChanceTip>
+  <QING_NameZH_UI_SectionAdvanced>诊断</QING_NameZH_UI_SectionAdvanced>
+  <QING_NameZH_UI_ExportLog>导出诊断</QING_NameZH_UI_ExportLog>
+  <QING_NameZH_UI_ExportLogHint>会把未翻译的名字与名字池覆盖率写进 Player.log，并在 Config 文件夹生成名单文件。</QING_NameZH_UI_ExportLogHint>
+  <QING_NameZH_UI_EnableAll>启用所有名称翻译</QING_NameZH_UI_EnableAll>
+  <QING_NameZH_UI_EnableAllTip>总开关。关闭后不再改动任何名字，已应用的译文会恢复原文；名称包与细分设置保持原样，方便下次一键恢复。</QING_NameZH_UI_EnableAllTip>
+  <QING_NameZH_UI_GroupBuiltIn>内置基础包</QING_NameZH_UI_GroupBuiltIn>
+  <QING_NameZH_UI_GroupSupplement>补充包</QING_NameZH_UI_GroupSupplement>
+  <QING_NameZH_UI_MarkBuiltIn>内置</QING_NameZH_UI_MarkBuiltIn>
+  <QING_NameZH_UI_MarkSupplement>补充包</QING_NameZH_UI_MarkSupplement>
+  <QING_NameZH_UI_StyleChance>风格占比</QING_NameZH_UI_StyleChance>
+  <QING_NameZH_UI_StyleChanceTip>翻译名字时，有多大比例改用这个补充包的译法。100% 表示完全接管，基础包的译名不再出现；50% 表示一半的译文用这个风格。这类包逐词独立判定，与生成包的「生成占比」是两套机制。</QING_NameZH_UI_StyleChanceTip>
+  <QING_NameZH_UI_BasePackWarnTitle>取消基础包</QING_NameZH_UI_BasePackWarnTitle>
+  <QING_NameZH_UI_BasePackWarnBody>基础包是所有译名的来源。停用之后，本页的名称包都不再提供翻译，绝大多数原版名字会恢复英文。确定要停用吗？</QING_NameZH_UI_BasePackWarnBody>
+  <QING_NameZH_KindPlaceGenerator>地名生成器</QING_NameZH_KindPlaceGenerator>
+  <QING_NameZH_UI_PlaceChance>生成占比</QING_NameZH_UI_PlaceChance>
+  <QING_NameZH_UI_PlaceChanceTip>生成派系、定居点、地标与商船名时，先按这一类地名下所有启用包的占比之和决定这次要不要用中文词根（封顶 100%），命中后再按各包占比选词表；拼出的名字里每个词根都来自同一个包，不会两套地名混拼。100% = 必定接管，0% = 保持原版英文名。只影响之后新生成的地名。</QING_NameZH_UI_PlaceChanceTip>
+</LanguageData>

@@ -1,0 +1,78 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- ============================================================
+       青的角色名称汉化补全（Qing's Name Pack ZH）
+       目标 RimWorld 1.7 / net10.0 / C# 14
+       编译引用：游戏根 4 个程序集 + Harmony mod 的 0Harmony.dll
+       ============================================================ -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <AssemblyName>QingNameZH</AssemblyName>
+    <RootNamespace>QingNameZH</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Nullable>annotations</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+  </PropertyGroup>
+
+  <!-- 本机路径；换机器时用 -p:GameDir=... -p:HarmonyDir=... 覆盖 -->
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\RimWorld</GameDir>
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">D:\SteamLibrary\steamapps\workshop\content\294100\2009463077\1.7\Assemblies</HarmonyDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 1.7 把 UnityEngine 各模块合并为 UnityStubs.dll，且没有 Assembly-CSharp-firstpass.dll -->
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(GameDir)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RimWorld">
+      <HintPath>$(GameDir)\RimWorld.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>$(GameDir)\Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Harmony 不在游戏根目录，来自 brrainz.harmony 的 1.7 分支 -->
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- EnableDefaultCompileItems=false：新增 .cs 必须在这里登记，否则不参与编译 -->
+  <ItemGroup>
+    <Compile Include="0 Framework 框架\NamePack.cs" />
+    <Compile Include="0 Framework 框架\NamePackManifest.cs" />
+    <Compile Include="0 Framework 框架\NamePackLoader.cs" />
+    <Compile Include="0 Framework 框架\NameTranslationDictionary.cs" />
+    <Compile Include="0 Framework 框架\NameTranslationApplier.cs" />
+    <Compile Include="0 Framework 框架\NameTranslationSettings.cs" />
+    <Compile Include="0 Framework 框架\NameGenerator.cs" />
+    <Compile Include="0 Framework 框架\PlaceNameGenerator.cs" />
+    <Compile Include="1 Patches 补丁\Patch_NameBank_AddNames.cs" />
+    <Compile Include="1 Patches 补丁\Patch_SolidBioDatabase_LoadAllBios.cs" />
+    <Compile Include="1 Patches 补丁\Patch_PawnBioAndNameGenerator.cs" />
+    <Compile Include="1 Patches 补丁\Patch_NameGenerator_GenerateName.cs" />
+    <Compile Include="2 Bootstrap 启动\QingNameZH_Mod.cs" />
+    <Compile Include="3 UI 界面\0 Common 通用\QingNameTheme_设计令牌.cs" />
+    <Compile Include="3 UI 界面\0 Common 通用\QingNameControls_自绘控件.cs" />
+    <Compile Include="3 UI 界面\SettingsUI_Main.cs" />
+    <Compile Include="4 Utils 工具\CsvLineParser.cs" />
+    <Compile Include="4 Utils 工具\TextFileEncoding.cs" />
+  </ItemGroup>
+
+</Project>

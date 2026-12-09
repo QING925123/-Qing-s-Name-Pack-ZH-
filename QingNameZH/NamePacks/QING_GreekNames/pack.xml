@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NamePack>
+  <displayName>地中海风格：希腊</displayName>
+  <author>青茗</author>
+  <description>不翻译，直接生成希腊式中译名：姓氏 255 个、男名 395 个、女名 293 个、绰号 177 个。名字取希腊正教教名、古典时代人名与当代常用名，按现代希腊语读音转写成简体中文（Παπαδόπουλος → 帕帕多普洛斯，Γιώργος → 约尔戈斯），剔除生僻字。启用后在本包所在行右侧调节生成几率（默认 5%），决定新小人的名字换成希腊名的概率；与「东方风格：华夏」「东方风格：扶桑」互斥，多套风格同时开启会汇进同一个池子串味，建议只开一个。</description>
+  <category>names</category>
+  <type>generator</type>
+  <language>ChineseSimplified</language>
+  <version>1</version>
+</NamePack>

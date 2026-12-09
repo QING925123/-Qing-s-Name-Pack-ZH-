@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NamePack>
+  <displayName>风格：赛博朋克</displayName>
+  <author>青茗</author>
+  <description>霓虹、铬铁与数据洪流。用中文词根拼出派系、定居点、地标与商船名，例如「霓虹财团」「铬铁港」「数据链废墟」。补充包，默认关闭。</description>
+  <language>ChineseSimplified</language>
+  <version>1</version>
+  <type>placegenerator</type>
+  <category>places</category>
+</NamePack>

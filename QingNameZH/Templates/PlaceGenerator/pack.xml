@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  名称包清单（地名生成包骨架）
+
+  用法：把整个 PlaceGenerator 目录复制到 <你的Mod>/NamePacks/ 下，改成自己的目录名。
+  地名生成包不翻译，直接用词根拼中文地名，所以需要七组词表。
+  完整说明见 Docs/名称包开发规范.md 第 5.6 节。
+
+  提示：地名是「核心词 + 组合词」拼出来的，核心词不要以组合词结尾，
+  否则会拼出「夜城城」这种叠字。模板里的示例词请全部替换。
+-->
+<NamePack>
+  <displayName>示例风格地名池</displayName>
+  <author>你的名字</author>
+
+  <!-- 写清风格取向与词表规模，玩家靠这句话判断要不要开 -->
+  <description>某个风格的中文地名池：定居点核心词与后缀、派系核心词与政体、地标核心词与后缀、商船整名。启用后按概率直接拼出中文地名。</description>
+
+  <language>ChineseSimplified</language>
+  <version>1</version>
+
+  <!-- translator 翻译包 / generator 生成包 / placegenerator 地名生成包 -->
+  <type>placegenerator</type>
+
+  <!-- 地名生成包请用 places，否则会显示在姓名页 -->
+  <category>places</category>
+</NamePack>

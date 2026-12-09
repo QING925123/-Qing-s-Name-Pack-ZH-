@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NamePack>
+  <displayName>基础姓名包</displayName>
+  <author>青茗</author>
+  <description>覆盖原版随机名池（首名、姓氏、绰号）、固定传记名、帝国人名、猪人与废土人绰号、异象加入者等，共 23,754 条。常见人名逐条精译，其余生僻名按英语读音音译。默认开启，可单独关闭。</description>
+  <category>names</category>
+  <type>translator</type>
+  <language>ChineseSimplified</language>
+  <version>1</version>
+</NamePack>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NamePack>
+  <displayName>东方风格：华夏</displayName>
+  <author>青茗</author>
+  <description>不翻译，直接生成中文名：姓氏 539 个（含欧阳、司马等复姓）、男名 4480 个、女名 3896 个、绰号 832 个，取自真实中文姓名语料（wainshine/Chinese-Names-Corpus，Apache-2.0）。启用后在本包所在行右侧调节生成几率（默认 5%），决定新小人的名字换成中文名的概率；与「基础姓名包」互补。补充包默认关闭，需在设置里勾选。</description>
+  <category>names</category>
+  <type>generator</type>
+  <language>ChineseSimplified</language>
+  <version>1</version>
+</NamePack>

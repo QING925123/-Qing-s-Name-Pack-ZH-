@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QING_NameZH_ModName>Qing's Name Pack ZH</QING_NameZH_ModName>
+  <QING_NameZH_SettingsCategory>Qing's Name Pack ZH</QING_NameZH_SettingsCategory>
+  <QING_NameZH_Intro>Maps English names to Chinese. Any mod can ship a NamePacks folder and it is picked up automatically.</QING_NameZH_Intro>
+  <QING_NameZH_ScopeShuffled>Shuffled names (pawn generation, renames)</QING_NameZH_ScopeShuffled>
+  <QING_NameZH_ScopeShuffledTip>Applies to the random name pool in NameBank.</QING_NameZH_ScopeShuffledTip>
+  <QING_NameZH_ScopeSolid>Solid bio names (world pawn database)</QING_NameZH_ScopeSolid>
+  <QING_NameZH_ScopeSolidTip>Applies to SolidBioDatabase and fixed names in player content.</QING_NameZH_ScopeSolidTip>
+  <QING_NameZH_OnlyChinese>Only when the UI is Chinese</QING_NameZH_OnlyChinese>
+  <QING_NameZH_OnlyChineseTip>Keeps Chinese names away from English players. When off, names are replaced in any language.</QING_NameZH_OnlyChineseTip>
+  <QING_NameZH_LogMissing>Log untranslated names (troubleshooting)</QING_NameZH_LogMissing>
+  <QING_NameZH_LogMissingTip>Writes English names without a translation to the log on startup, so data can be filled in.</QING_NameZH_LogMissingTip>
+  <QING_NameZH_PacksHeader>Name packs: {0} found, {1} enabled</QING_NameZH_PacksHeader>
+  <QING_NameZH_TabNames>Name packs</QING_NameZH_TabNames>
+  <QING_NameZH_TabPlaces>Place &amp; faction packs</QING_NameZH_TabPlaces>
+  <QING_NameZH_ChanceValue>{0}%</QING_NameZH_ChanceValue>
+  <QING_NameZH_UI_GenShare>Gen share</QING_NameZH_UI_GenShare>
+  <QING_NameZH_UI_GenShareTip>The total chance a new pawn gets a styled name is the sum of all enabled generator packs' shares; once that hits, the pack is picked in proportion to those shares. With Xia 5% and Fuso 10%: 15% of pawns get a styled name, about one third Xia and two thirds Fuso. Whole names stay in one pack: first, last and nickname all come from the same pack and are never mixed. Surnames are still forced to match so families stay consistent. Affects newly generated pawns only.</QING_NameZH_UI_GenShareTip>
+  <QING_NameZH_UI_ShareTotal>Total {0}%</QING_NameZH_UI_ShareTotal>
+  <QING_NameZH_UI_ShareCapped>Total {0}% → always styled, split by share: {1}</QING_NameZH_UI_ShareCapped>
+  <QING_NameZH_KindGenerator>Generator</QING_NameZH_KindGenerator>
+  <QING_NameZH_SelectAll>All</QING_NameZH_SelectAll>
+  <QING_NameZH_SelectNone>None</QING_NameZH_SelectNone>
+  <QING_NameZH_NoPacks>No name packs found. Drop one into any mod's NamePacks folder, then hit Rescan.</QING_NameZH_NoPacks>
+  <QING_NameZH_RestartHint>Changes only affect newly generated characters; restart the game to fully reset the random name pool.</QING_NameZH_RestartHint>
+  <QING_NameZH_Rescan>Rescan</QING_NameZH_Rescan>
+  <QING_NameZH_SourceBuiltIn>Built-in pack</QING_NameZH_SourceBuiltIn>
+  <QING_NameZH_SourceMod>Other mod</QING_NameZH_SourceMod>
+  <QING_NameZH_SourceExternal>External folder</QING_NameZH_SourceExternal>
+  <QING_NameZH_EntryCount>{0} entries</QING_NameZH_EntryCount>
+  <QING_NameZH_InvalidLines>{0} encoding/format issues</QING_NameZH_InvalidLines>
+  <QING_NameZH_RescanTip>Rescans every mod's NamePacks folder. Use this after adding or editing a pack.</QING_NameZH_RescanTip>
+  <QING_NameZH_ExportLogTip>Writes untranslated names and name-pool coverage into the log file.</QING_NameZH_ExportLogTip>
+  <QING_NameZH_UI_TabGlobal>Global</QING_NameZH_UI_TabGlobal>
+  <QING_NameZH_UI_SectionScope>Translation</QING_NameZH_UI_SectionScope>
+  <QING_NameZH_UI_SectionGenerate>Chinese name generation</QING_NameZH_UI_SectionGenerate>
+  <QING_NameZH_UI_NickChance>Nickname rate</QING_NameZH_UI_NickChance>
+  <QING_NameZH_UI_NickChanceTip>When a Chinese name is generated, how often it also gets a nickname. Nicknames come only from the picked pack's own nickname list — never derived from the name and never borrowed from another pack; a pack without a nickname list simply gets none. Vanilla pawns usually have only a first and last name, so this defaults to 10%: roughly one in ten generated Chinese names carries a nickname. 0% keeps names to first + last, 100% gives every one a nickname. Affects newly generated pawns only.</QING_NameZH_UI_NickChanceTip>
+  <QING_NameZH_UI_SectionAdvanced>Diagnostics</QING_NameZH_UI_SectionAdvanced>
+  <QING_NameZH_UI_ExportLog>Export diagnostics</QING_NameZH_UI_ExportLog>
+  <QING_NameZH_UI_ExportLogHint>Dumps untranslated names and name-pool coverage to Player.log, plus a list file in Config.</QING_NameZH_UI_ExportLogHint>
+  <QING_NameZH_UI_EnableAll>Enable all name translation</QING_NameZH_UI_EnableAll>
+  <QING_NameZH_UI_EnableAllTip>Master switch. When off, no name is touched and applied translations are reverted. Pack selection and detail settings are kept as-is so you can turn it back on in one click.</QING_NameZH_UI_EnableAllTip>
+  <QING_NameZH_UI_GroupBuiltIn>Built-in base packs</QING_NameZH_UI_GroupBuiltIn>
+  <QING_NameZH_UI_GroupSupplement>Supplementary packs</QING_NameZH_UI_GroupSupplement>
+  <QING_NameZH_UI_MarkBuiltIn>Built-in</QING_NameZH_UI_MarkBuiltIn>
+  <QING_NameZH_UI_MarkSupplement>Supplement</QING_NameZH_UI_MarkSupplement>
+  <QING_NameZH_UI_StyleChance>Style share</QING_NameZH_UI_StyleChance>
+  <QING_NameZH_UI_StyleChanceTip>When a name is translated, how much of this pack's wording shows up. 100% means it fully takes over and the base pack's translations no longer appear; 50% means half the translations use this style. These packs are rolled word by word, which is a separate mechanism from a generator pack's share.</QING_NameZH_UI_StyleChanceTip>
+  <QING_NameZH_UI_BasePackWarnTitle>Disable base pack</QING_NameZH_UI_BasePackWarnTitle>
+  <QING_NameZH_UI_BasePackWarnBody>The base pack is the source of every translation. Without it, no pack on this page can translate and most vanilla names go back to English. Disable it anyway?</QING_NameZH_UI_BasePackWarnBody>
+  <QING_NameZH_KindPlaceGenerator>Place generator</QING_NameZH_KindPlaceGenerator>
+  <QING_NameZH_UI_PlaceChance>Gen share</QING_NameZH_UI_PlaceChance>
+  <QING_NameZH_UI_PlaceChanceTip>When a faction, settlement, landmark or trade ship is named, the sum of all enabled packs' shares for that kind decides whether Chinese word roots are used at all (capped at 100%); if it hits, one pack is picked in proportion to those shares. Every word root in the result comes from that same pack, so two place styles are never mixed. 100% = always take over, 0% = keep the vanilla English name. Only affects newly generated places.</QING_NameZH_UI_PlaceChanceTip>
+</LanguageData>

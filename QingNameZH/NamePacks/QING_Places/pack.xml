@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NamePack>
+  <displayName>基础地名与组织包</displayName>
+  <author>青茗</author>
+  <description>覆盖派系城镇名、公司与企业名、星名与星名前缀、机械族名等，共 734 条。著名地名沿用通行中文译名，其余按英语读音音译。默认开启，可单独关闭。</description>
+  <category>places</category>
+  <type>translator</type>
+  <language>ChineseSimplified</language>
+  <version>1</version>
+</NamePack>
